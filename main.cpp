@@ -38,11 +38,8 @@ int main(){
     cout<<"556373";
     cout<<"56677"
     cout<<"23456";
-<<<<<<< Updated upstream
     cout<<"67755";
     cout<<"yuio";
-=======
     cout<<"667755";
->>>>>>> Stashed changes
     return 0;
 }
