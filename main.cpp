@@ -43,5 +43,6 @@ int main(){
     cout<<"667755";
     cout<<"555";
     cout<<"333";
+    cout<<"1234";
     return 0;
 }
