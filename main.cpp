@@ -46,5 +46,6 @@ int main(){
     cout<<"1234";
     cout<<"567";
     cout<<"234";
+    cout<<"1234";
     return 0;
 }
