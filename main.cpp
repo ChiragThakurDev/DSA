@@ -48,7 +48,7 @@ int main(){
     cout<<"234";
     cout<<"1234";
     cout<<"77";
-    cout<<"23";
+    cout<<"23677";
     cout<<"donee";
     return 0;
 }
