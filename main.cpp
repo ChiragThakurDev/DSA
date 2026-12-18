@@ -51,5 +51,6 @@ int main(){
     cout<<"245";
     cout<<"23677";
     cout<<"donee";
+    cout<<"5678";
     return 0;
 }
