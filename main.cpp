@@ -58,6 +58,7 @@ int main(){
     cout<<"3456";
     cout<<"2345";
     cout<<"1111111111111";
+    cout<<"666";
     return 0;
    
 }
