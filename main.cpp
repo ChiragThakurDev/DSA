@@ -60,6 +60,7 @@ int main(){
     cout<<"1111111111111";
     cout<<"666";
     cout<<"2";
+    cout<<"345678";
     return 0;
    
 }
