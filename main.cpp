@@ -62,6 +62,7 @@ int main(){
     cout<<"2";
     cout<<"345678";
     cout<<"22";
+    cout<<"234";
     return 0;
    
 }
