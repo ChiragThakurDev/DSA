@@ -63,6 +63,7 @@ int main(){
     cout<<"345678";
     cout<<"22";
     cout<<"234";
+    cout<<"34567";
     return 0;
    
 }
